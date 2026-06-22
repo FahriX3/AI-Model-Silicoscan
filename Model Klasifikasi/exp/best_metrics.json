@@ -1,0 +1,12 @@
+{
+  "epoch": 19,
+  "val_loss": 1.1451177283714378,
+  "val_acc": 0.6251366120218579,
+  "val_f1": 0.6156091100112221,
+  "classes": [
+    "folder_STB",
+    "folder_TB",
+    "folder_normal",
+    "folder_silicosis"
+  ]
+}

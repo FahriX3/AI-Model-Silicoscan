@@ -1,0 +1,19 @@
+SWIN TRANSFORMER FINE-TUNING
+============================================================
+Image size       : 224 (Resize 256)
+Batch size       : 32
+Epochs           : 30
+Best val acc     : 0.6251
+Best val f1      : 0.6156
+
+Classification Report:
+                  precision    recall  f1-score   support
+
+      folder_STB       0.57      0.64      0.61       227
+       folder_TB       0.58      0.48      0.52       225
+   folder_normal       0.59      0.67      0.63       144
+folder_silicosis       0.71      0.70      0.70       319
+
+        accuracy                           0.63       915
+       macro avg       0.61      0.62      0.62       915
+    weighted avg       0.63      0.63      0.62       915
